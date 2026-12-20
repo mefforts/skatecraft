@@ -2,7 +2,7 @@
 
 You are a skateboard. Take the forest path, cross the bridge to the castle gate, or roll down the road to the skatepark.
 
-**[Download Skatecraft for desktop browsers](https://github.com/mefforts/skatecraft/releases/download/v0.1.0/Skatecraft.zip)**
+**[Download Skatecraft for desktop browsers](https://github.com/mefforts/skatecraft/archive/refs/tags/v0.1.0.zip)**
 
 Extract the ZIP and open `Skatecraft.html` in a WebGL 2 browser such as Chrome or Edge. The build runs offline.
 
