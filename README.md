@@ -2,7 +2,7 @@
 
 You are the skateboard. Ride through the woods, down the castle bridge or into the industrial skatepark.
 
-**[Download Skatecraft v0.5.0](https://github.com/mefforts/skatecraft/archive/refs/tags/v0.5.0.zip)**
+**[Download Skatecraft v0.6.0](https://github.com/mefforts/skatecraft/archive/refs/tags/v0.6.0.zip)**
 
 Extract the ZIP and open **Skatecraft.html** in a WebGL 2 desktop browser such as Chrome or Edge. It runs offline. **H** pauses and opens the controls.
 
@@ -15,9 +15,11 @@ Try a short run-up, release W, then tap **Space**. The board keeps its velocity 
 ## Ride the wooden miniramp
 
 1. Press **=** and hold **W** until your first air. Release W and coast between the walls. The camera holds a side view. Keep your nose pointing the same way to come back down fakie, or spin your own 180. Tap **E** low on the curve to pump for height.
-2. Press **=** again. Hold **W + B** straight up the wall. The middle of the board rocks onto the lip. Release B to drop back in. Try **N** for the nose or **S** for the tail. Press S after gaining speed.
-3. Press **Shift + =**, release both keys and hold **W**. This time you approach at an angle and grind along the coping. Try **B + S** for a tailslide. Tap **X** to drop in or pop off with **Space**.
-4. For a kickflip into a nose stall, start straight again. Take air, hold **Space**, tap **D** to pick the kickflip and release Space. Hold **N** before you come down. Release N to ride away.
+2. Turn on **V**. The scarf marks the nose of the board diagram. White wheels, gold trucks and amber wood show what is touching right now. The text gives the last impact and speed into the surface.
+3. Start again with **=**. Hold **W + B** to rock the middle of the board on the coping. Let go of B to drop in. On your next air, try **B + N** to put the nose on the lip, then **B + S** for the tail. Start the weight shift before you come down. N or S alone can balance on the pair of wheels instead.
+4. Tap **D** briefly as you start up the wall. Carry some speed along the coping, keep the deck across it and try the same contacts for a boardslide, noseslide or tailslide. A crooked catch or an unfinished flip can throw the board. It recovers in place. Press **R** for another try.
+5. Press **Shift + =**, release both keys and hold **W**. Roll in from the platform to set both trucks on the pipe. Try holding **N** or **S** just before contact to lift the opposite truck. Tap **X** to drop in or pop off with **Space**.
+6. Try the straight air again with a short spin. Aim for a quarter turn, then let the spin slow before you land. With little speed along the lip, both trucks can hold an axle stall. Press **X** to drop in.
 
 ## The board
 
@@ -34,22 +36,18 @@ For continuous mouse steering, press **L**. **Esc** releases the cursor. A push 
 
 **Tricks.** While the wheel is open, time slows. Flick right for a kickflip, left for a heelflip, or diagonally for the two shove-its, 360 flip or laser flip. Release to commit. Returning to the centre cancels. Keyboard players can pick with Q/E, A/D or Z/C for the upper, middle and lower pairs. The earlier F, Q, J and C shortcuts still work outside the wheel.
 
-**Grinds.** Approach along an edge and meet it from above, or ride up a curved wall at an angle. Catching the lip depends on your angle and speed along it. If the grind slows to a stop on the coping, tap X to drop back in. Turn a quarter turn in flight or use B to get sideways. A sideways lock lasts until you leave the edge.
+**Grinds.** On the wooden mini and the quarter pipes, the first part to catch matters. The nose, center and tail slide on wood. A 50–50 needs both trucks, a nosegrind needs the front truck and a 5–0 needs the rear. Moving weight after the catch does not rename a grind. Pop and land again to change contacts. Wheel slides lose speed faster than wood, and wood slides slow faster than metal grinds.
 
-| Contact | Along the edge | Sideways |
-| --- | --- | --- |
-| Neutral | 50–50 | B · Boardslide |
-| Nose | N · Nosegrind | B + N · Noseslide |
-| Tail | S · 5–0 | B + S · Tailslide |
+The bowl rim, street rails and ledges still use the earlier controls. Land along the edge to grind, or turn across it or hold **B** to slide. Add **N** for nose or **S** for tail.
 
 ## Spots and session controls
 
 | Key | Where to ride |
 | --- | --- |
-| = / Shift + = | Wooden miniramp, straight or diagonal |
+| = / Shift + = | Wooden miniramp, straight or platform approach |
 | − | Concrete bowl rim. Hold W to catch the curve, then try changing contacts. |
 | 0 | Loading dock. Hold W for the stair rail, or offset your line for the sloping ledges on either side. |
-| 5 / 9 | Halfpipe, straight or diagonal. Hold E over the lip at 5 to transfer toward the bowl. |
+| 5 / 9 | Halfpipe, straight or platform approach. Hold E over the lip at 5 to transfer toward the bowl. |
 | 6 | Drop into the bowl |
 | 4 / 8 | Foundry rail and mill ledge. Pop at the paired paint stripes. |
 | 7 | Flat practice lane |
