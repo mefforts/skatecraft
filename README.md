@@ -2,7 +2,7 @@
 
 You are the skateboard. The red scarf marks your nose.
 
-**[Download Skatecraft v0.11.0](https://github.com/mefforts/skatecraft/archive/refs/tags/v0.11.0.zip)**
+**[Download Skatecraft v0.12.0](https://github.com/mefforts/skatecraft/archive/refs/tags/v0.12.0.zip)**
 
 Extract the ZIP and open **Skatecraft.html** in a desktop WebGL 2 browser such as Chrome or Edge. It runs offline.
 
@@ -11,6 +11,16 @@ Extract the ZIP and open **Skatecraft.html** in a desktop WebGL 2 browser such a
 The game opens on **The Mini**. Hold **W** and let the board ride both walls a few times. Watch the scarf as the board rolls backward. On the flat, **A / D** swing the nose around the rear truck. On the climb they turn the deck while your momentum carries you up the wall. Release the turn to keep that angle.
 
 Try a quick touch of **S** as the wall starts to curve upward. Let go while you're still rising. The nose lifts and the deck levels out. If the wood rests across the coping, let it roll back for a rock to fakie. Tap **Shift** while rocked to pivot back in for a rock and roll.
+
+## Link three walls
+
+Choose **Menu → Change spot → Mini · Right carve**. The start gives you a diagonal approach. Keep your hands off A / D for the first few passes and let the board carry that angle back across the ramp.
+
+1. **Boardslide** — Hold W. As the curve rises, tap S and release it before the coping. Once you feel the slide, briefly release W and press it again to drop in.
+2. **Tailslide** — You’re now rolling backward. Hold S on the next climb and let the tail catch. Release S to drop.
+3. **Noseslide** — Keep cruising. On the third climb, release W and press it again high on the wall. Hold through the catch. Release to come back in.
+
+Press W again on the flat to maintain speed. A press too low on the climb pumps for air. A late one can miss the lip. Try the same line from **Mini · Left carve**.
 
 ## Get some air
 
@@ -22,7 +32,7 @@ For more height on either ramp, release W briefly and press it again as you cros
 
 Choose **Menu → Change spot → Mini · Right carve**. Hold W. Once you're climbing, turn right with D. Try letting go at different points and watch which part touches first. Use A on **Mini · Left carve**. The **Halfpipe** has matching left and right carve starts. Give yourself more time to reach the taller wall before turning.
 
-The small diagram looks down on the lip. The gold line is the coping, the platform is above it, and the red band marks your nose. The dot shows how far forward or back you are weighting the deck. **0°** runs along the pipe. **90°** runs across it. The number shows the angle, while the diagram shows which side the nose is on.
+The small diagram looks down on the lip. The gold line is the coping, the platform is above it, and the red band marks your nose. The dot shows pressure. The gold arrow shows travel, so you can tell which end leads when you roll fakie. **0°** runs along the pipe. **90°** runs across it. The number shows the angle, while the diagram shows which side the nose is on.
 
 | Contact | When moving along the lip |
 | --- | --- |
@@ -33,14 +43,19 @@ The small diagram looks down on the lip. The gold line is the coping, the platfo
 | Rear hanger supported, front wheels resting on the platform | Feeble |
 | Nose or tail on the pipe, trucks clear | Noseslide or tailslide |
 
-With less speed along the lip, you can stall. Too little height or a rushed turn can miss. From a 50–50, use S to raise the nose or A / D to swing it around the rear truck. Let a slide run out, release held pressure, or tap W again to drop in early.
+With less speed along the lip, you can stall. Too little height or a rushed turn can miss. The last five moves stay visible across a normal crossing.
+
+- **On the wood**, A / D turn the board around its contact. The angle you leave with shapes your next approach. Try a short turn during a rock to set up a boardslide on the other wall.
+- **On a truck**, A / D pivot around the loaded hanger. Swing the nose toward the ramp to lead with it, or toward the platform to roll in tail first. If you leave a perfectly parallel stall, the board keeps the stance you came in with.
+- **In a nosegrind**, keep W down and tap S to settle both trucks into a 50–50. Hold S longer to lift the nose into a 5–0. Both trucks need to line up with the coping.
+- **To drop in**, release held pressure or tap W. A neutral stall rolls back after a short pause. Steering or keeping pressure on an unweighted stall gives you longer to make a correction.
 
 ## Controls
 
 | Input | Action |
 | --- | --- |
 | W | Hold to cruise, tap for quicker kicks. Press again at the stripe or low on the curve to pump for air. A fresh press higher up or in the air loads the nose. |
-| A / D | Steer on the ground, turn the deck on the wall, spin in the air. |
+| A / D | Steer from the rear on the ground, turn on the wall, pivot on coping, spin in the air. |
 | S | Manual on flat ground. Double tap and hold on the flat to brake. On a climb or in flight, hold to weight the tail and release to level out. |
 | Space | Hold for height, release to pop. Hold again in the air, choose a flip or spin with A/D and release. |
 | Shift | Revert on wheels or in flight. Hold A or D as you press to choose the direction. Holding Shift through the turn loads the end facing the lip. |
@@ -48,4 +63,4 @@ With less speed along the lip, you can stall. Too little height or a rushed turn
 
 **Menu → Session options** lets you slow the game down, hide lip hints, or turn on **Contacts** to see which wheels, hangers and deck sections are bearing weight. You can also set a retry point, change spots or head back to the crossroads.
 
-The mini and halfpipe check wheel, truck and deck contact. Once you catch, the game helps keep the contact on the coping and guides the drop back in. The board rights itself after a bail. Street rails, ledges and the bowl rim use a simpler angle and edge test. Sharp corners, late flips and hard sideways landings can still produce abrupt corrections.
+The 11 m wide mini and the concrete halfpipe check wheel, truck and deck contact. Once you catch, the game helps keep the contact on the coping and guides the drop back in. The board rights itself after a bail. Street rails, ledges and the bowl rim use a simpler angle and edge test. Sharp corners, late flips and hard sideways landings can still produce abrupt corrections.
