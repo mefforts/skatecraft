@@ -2,7 +2,7 @@
 
 You are the skateboard. The red scarf marks your nose.
 
-**[Download Skatecraft v0.12.0](https://github.com/mefforts/skatecraft/archive/refs/tags/v0.12.0.zip)**
+**[Download Skatecraft v0.13.0](https://github.com/mefforts/skatecraft/archive/refs/tags/v0.13.0.zip)**
 
 Extract the ZIP and open **Skatecraft.html** in a desktop WebGL 2 browser such as Chrome or Edge. It runs offline.
 
@@ -11,6 +11,19 @@ Extract the ZIP and open **Skatecraft.html** in a desktop WebGL 2 browser such a
 The game opens on **The Mini**. Hold **W** and let the board ride both walls a few times. Watch the scarf as the board rolls backward. On the flat, **A / D** swing the nose around the rear truck. On the climb they turn the deck while your momentum carries you up the wall. Release the turn to keep that angle.
 
 Try a quick touch of **S** as the wall starts to curve upward. Let go while you're still rising. The nose lifts and the deck levels out. If the wood rests across the coping, let it roll back for a rock to fakie. Tap **Shift** while rocked to pivot back in for a rock and roll.
+
+## Stay on one lip
+
+Choose **Menu → Change spot → Mini · Coping right**. Try the following line on the same stretch of steel.
+
+1. **50–50** — Hold W as you roll toward the lip. Let W go once both axle bars are green.
+2. **Smith** — Hold D until the nose dips into the ramp. Let go to hold that angle on the rear truck.
+3. **Back to 50–50** — Turn back with A. Release near parallel when the free axle turns gold. Gold means the wheels have clearance. Green means the truck is on the pipe. If you overshoot, turn back slightly.
+4. **Choose your exit** — You can wait on both trucks as long as the lip supports them. To go fakie, turn a little farther with A until the tail points into the ramp, let go, then tap W. For nose first, turn with D instead. From both trucks you can also press A and W together for fakie or D and W for nose first.
+
+Swap A and D on **Mini · Coping left**. If you keep turning through parallel, you can carry the front wheels over the pipe onto the platform for a Feeble. Riding beyond the end of the pipe still costs you support.
+
+Holding a turn on a transition, during a grind or in the air eases into slow motion. Release to resume normal speed. You can disable this in **Menu → Session options**. Light taps make small corrections at every speed. You can still steer as you come back down the wall.
 
 ## Link three walls
 
@@ -46,9 +59,13 @@ The small diagram looks down on the lip. The gold line is the coping, the platfo
 With less speed along the lip, you can stall. Too little height or a rushed turn can miss. The last five moves stay visible across a normal crossing.
 
 - **On the wood**, A / D turn the board around its contact. The angle you leave with shapes your next approach. Try a short turn during a rock to set up a boardslide on the other wall.
-- **On a truck**, A / D pivot around the loaded hanger. Swing the nose toward the ramp to lead with it, or toward the platform to roll in tail first. If you leave a perfectly parallel stall, the board keeps the stance you came in with.
+- **On a truck**, A / D pivot around the loaded hanger. Swing the nose toward the ramp to lead with it, or toward the platform to roll in tail first. A neutral W tap from both trucks keeps the stance you came in with.
 - **In a nosegrind**, keep W down and tap S to settle both trucks into a 50–50. Hold S longer to lift the nose into a 5–0. Both trucks need to line up with the coping.
-- **To drop in**, release held pressure or tap W. A neutral stall rolls back after a short pause. Steering or keeping pressure on an unweighted stall gives you longer to make a correction.
+- **To drop in**, release held pressure or tap W. A neutral rock rolls back after a short pause. A supported axle stall waits for you. Steering or keeping pressure on an unweighted stall gives you longer to make a correction.
+
+## What’s still in development
+
+The game still helps with balance and the turn back into the ramp. A straight bar, a round bowl rim and a quarter pipe each have different collision calculations. The next physics goal is to make the same approach behave consistently on all three, including at the seam between two pieces of coping.
 
 ## Controls
 
