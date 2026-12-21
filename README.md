@@ -2,46 +2,44 @@
 
 You are the skateboard. The red scarf marks your nose.
 
-**[Download Skatecraft v0.9.0](https://github.com/mefforts/skatecraft/archive/refs/tags/v0.9.0.zip)**
+**[Download Skatecraft v0.10.0](https://github.com/mefforts/skatecraft/archive/refs/tags/v0.10.0.zip)**
 
 Extract the ZIP and open **Skatecraft.html** in a desktop WebGL 2 browser such as Chrome or Edge. It runs offline.
 
-## Start with a rock
+## First ride
 
-The game opens on **The Mini**. Hold **W** through the flat and let the board climb the wall. Add **S** on the curve. Wait for the front wheels to cross the pipe and the middle of the deck to settle.
+The game opens on **The Mini**. Hold **W** and let the board ride both walls a few times. Watch the scarf as the board rolls backward. On the flat, **A / D** swing the nose around the rear truck. On the climb they turn the deck while your momentum carries you up the wall. Release the turn to keep that angle.
 
-- **Rock to fakie** — Release S to bring the front wheels back over the pipe and ride out backward.
-- **Rock and roll** — Tap Shift while rocked, then let go of S. The board turns back into the ramp.
+Try a quick touch of **S** as the wall starts to curve upward. Let go while you're still rising. The nose lifts and the deck levels out. If the wood rests across the coping, let it roll back for a rock to fakie. Tap **Shift** while rocked to pivot back in for a rock and roll.
 
-## Try a moving line
+## Find a line
 
-Choose **Menu → Change spot → Mini · Right carve**. This sets your starting angle and camera. Hold W from the start and wait until the board begins climbing before you add the other keys. Keep S held through the catch.
+Choose **Menu → Change spot → Mini · Right carve**. Hold W. Once you're climbing, turn right with D. Try letting go at different points and watch which part touches first. Use A on **Mini · Left carve**.
 
-| Trick | What to do | What to watch |
-| --- | --- | --- |
-| Boardslide | Add S alone on the climb. | The middle of the deck slides across the coping. |
-| 50–50 | On a fresh approach, add S and D together on the climb. Let go of D once both trucks catch. | Both hangers grind along the pipe. |
-| 5–0 | From that 50–50, tap D and release it. | The nose lifts and the rear truck stays loaded. |
-| Smith | From the 50–50 or 5–0, hold D. | The nose swings over the open ramp and dips. |
-| Feeble | Hold A instead. | The front wheels cross the coping and rest on the platform. |
+The small diagram looks down on the lip. The gold line is the coping, the platform is above it, and the red band marks your nose. **0°** runs along the pipe. **90°** runs across it. The number shows the angle, while the diagram shows which side the nose is on.
 
-Let go of the turn key to lift the nose. **Release S to drop in.** On **Mini · Left carve**, swap A and D. Try the same moves from the regular start by steering slightly across the ramp before you climb. A straighter approach gives you stalls. Come up short or turn late and you can miss the catch.
+| Contact | When moving along the lip |
+| --- | --- |
+| Middle of the deck across the coping | Boardslide |
+| Both trucks lined up with the pipe | 50–50 |
+| Rear hanger supported, front truck lifted | 5–0 |
+| Rear hanger supported, nose dipping into the ramp | Smith |
+| Rear hanger supported, front wheels resting on the platform | Feeble |
+| Nose or tail on the pipe, trucks clear | Noseslide or tailslide |
 
-Use **Menu → Session options** to turn lip hints off or enable **Contacts**. The small board diagram shows the wheels, trucks and wood touching the ramp.
+With less speed along the lip, you can stall. Too little height or a rushed turn can miss. From a 50–50, use S to raise the nose or A / D to swing it around the rear truck. Let a slide run out, release held pressure, or tap W again to drop in early.
 
 ## Controls
 
 | Input | Action |
 | --- | --- |
-| W | Hold to push, tap for quicker kicks. Tap again low on the curve to pump for air. A fresh press on the coping drops in. |
-| A / D | Steer on wheels, spin in the air or turn a loaded board on the mini wall. |
-| S | Hold to manual or balance. On flat ground, tap twice and hold to brake. |
-| Space | Hold for height, release to pop. Hold again in the air, choose a trick with A/D and release. |
-| Shift | Revert on wheels or in flight. Hold A or D as you press to choose the direction. Hold Shift through the turn to load the end facing the lip. |
+| W | Hold to cruise, tap for quicker kicks. Press again low on the curve to pump for air. A fresh press higher up or in the air loads the nose. |
+| A / D | Steer on the ground, turn the deck on the wall, spin in the air. |
+| S | Manual on flat ground. Double tap and hold on the flat to brake. On a climb or in flight, hold to weight the tail and release to level out. |
+| Space | Hold for height, release to pop. Hold again in the air, choose a flip or spin with A/D and release. |
+| Shift | Revert on wheels or in flight. Hold A or D as you press to choose the direction. Holding Shift through the turn loads the end facing the lip. |
 | Right mouse | Drag to orbit. Release to keep the angle. Right-click to restore follow. |
 
-For a nose stall, release W on the climb, hold S and tap W. For a tail stall, tap S twice on the curve and hold the second press.
+**Menu → Session options** lets you slow the game down, hide lip hints, or turn on **Contacts** to see which wheels, hangers and deck sections are bearing weight. You can also set a retry point, change spots or head back to the crossroads.
 
-**Menu** also lets you retry, set a marker, change speed or pick another spot. **Mini · Deck** starts you on the platform. The crossroads, woods, castle and city are still available.
-
-This prototype uses assisted weight transfer and individual wheel, hanger and deck contacts. Rear-truck pivots into Smiths and feebles are available on the wooden mini. Street ledges, rails and the bowl rim use the older grind model. Sharp corners and some off-axis landings can still cause sudden corrections.
+This build uses assisted weight transfer and contact constraints on the wooden mini. Street rails, ledges and the bowl rim use a simpler angle and edge test. Some sharp corners, high-speed landings and bail recoveries can still produce abrupt corrections.
