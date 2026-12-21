@@ -2,7 +2,7 @@
 
 You are the skateboard. The red scarf marks your nose.
 
-**[Download Skatecraft v0.14.0](https://github.com/mefforts/skatecraft/archive/refs/tags/v0.14.0.zip)**
+**[Download Skatecraft v0.15.0](https://github.com/mefforts/skatecraft/archive/refs/tags/v0.15.0.zip)**
 
 Extract the ZIP and open **Skatecraft.html** in a desktop WebGL 2 browser such as Chrome or Edge. It runs offline.
 
@@ -11,6 +11,22 @@ Extract the ZIP and open **Skatecraft.html** in a desktop WebGL 2 browser such a
 The game opens on **The Mini**. Hold **W** and let the board ride both walls a few times. Watch the scarf as the board rolls backward. On the flat, **A / D** swing the nose around the rear truck. On the climb they turn the deck while your momentum carries you up the wall. Release the turn to keep that angle.
 
 Try a quick touch of **S** as the wall starts to curve upward. Let go while you're still rising. The nose lifts and the deck levels out. If the wood rests across the coping, let it roll back for a rock to fakie. Tap **Shift** while rocked to pivot back in for a rock and roll.
+
+## Feel what hit first
+
+Enable **Menu → Session options → Contacts**. The diagram lights up under the parts touching the obstacle. The gold reading shows the impulse of a hit per kilogram. A moment later the bar shows the load relative to the board’s weight.
+
+- **Wheels** roll freely in their own direction and scrub speed sideways. A single wheel can twist the deck. Land too far into a spin and it can give way.
+- **Trucks** carry speed along steel. With only one hanger on the pipe, the other end can rock until a wheel touches down.
+- **Wood** drags harder on a slide. A nose or tail landing puts the support farther from the middle of the board, changing how fast the other end swings.
+
+Try taking the same line twice. Release a turn just before touchdown on the first pass, then hold it through the landing on the second. Listen for the different impacts. Hard landings cost more speed, so pump to keep getting air.
+
+## Ride a wall or the top of it
+
+Choose **Menu → Change spot → Mill · Wallride**. Hold **W** and tap **Space** at the painted stripes. Stay nearly parallel to the wall. Once the wheels touch, **D** leans in, **A** releases and **Space** pops away. Swap A and D for a wall on the other side. Gravity pulls you down even if you keep leaning.
+
+At **Yard · Parapet**, **Ruins · Parapet** or **Castle · Parapet**, hold **W** and tap **Space** at the stripes for a 50–50. Repeat with about a third of a second of charge to ride on top. The castle parapet follows the slope of the bridge.
 
 ## Ride the bend
 
@@ -75,7 +91,9 @@ With less speed along the lip, you can stall. Too little height or a rushed turn
 
 The same contact checks now measure all four wheels, both metal hangers and the underside of the deck against rails, ledges, bowl rims and coping. The board keeps its lateral placement on a rail or rim. On a wide hubba the wheels can carry the load before either hanger reaches the top.
 
-Balance still gets help. A supported board follows gentle curves, and the quarter pipe still guides the turn on re-entry. Hard sideways impacts, tight corners and late flips can produce abrupt corrections. The board rights itself after a bail.
+The game still helps balance a supported board, limits which landings can catch and helps set the initial direction of a drop. Hard sideways impacts, tight corners and late flips can produce abrupt corrections. The board rights itself after a bail.
+
+Perimeter ledges and solid wall faces are open for skating. You can also ride exposed platform, ramp and stair sides where there's room for the wheels. Distant scenery, decorative props and the outer safety boundary still have limits.
 
 ## Controls
 
@@ -84,7 +102,7 @@ Balance still gets help. A supported board follows gentle curves, and the quarte
 | W | Hold to cruise, tap for quicker kicks. Press again at the stripe or low on the curve to pump for air. A fresh press higher up or in the air loads the nose. |
 | A / D | Steer from the rear on the ground, turn on the wall, pivot on coping, spin in the air. |
 | S | Manual on flat ground. Double tap and hold on the flat to brake. On a climb or in flight, hold to weight the tail and release to level out. |
-| Space | Hold for height, release to pop. Hold again in the air, choose a flip or spin with A/D and release. |
+| Space | Hold for height, release to pop. Press on a wallride to jump away. Hold again in the air, choose a flip or spin with A/D and release. |
 | Shift | Revert on wheels or in flight. Hold A or D as you press to choose the direction. Holding Shift through the turn loads the end facing the lip. |
 | Right mouse | Drag to orbit. Release to keep the angle. Right-click to restore follow. |
 
