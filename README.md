@@ -2,7 +2,7 @@
 
 You are the skateboard. The red scarf marks your nose.
 
-**[Download Skatecraft v0.13.0](https://github.com/mefforts/skatecraft/archive/refs/tags/v0.13.0.zip)**
+**[Download Skatecraft v0.14.0](https://github.com/mefforts/skatecraft/archive/refs/tags/v0.14.0.zip)**
 
 Extract the ZIP and open **Skatecraft.html** in a desktop WebGL 2 browser such as Chrome or Edge. It runs offline.
 
@@ -11,6 +11,14 @@ Extract the ZIP and open **Skatecraft.html** in a desktop WebGL 2 browser such a
 The game opens on **The Mini**. Hold **W** and let the board ride both walls a few times. Watch the scarf as the board rolls backward. On the flat, **A / D** swing the nose around the rear truck. On the climb they turn the deck while your momentum carries you up the wall. Release the turn to keep that angle.
 
 Try a quick touch of **S** as the wall starts to curve upward. Let go while you're still rising. The nose lifts and the deck levels out. If the wood rests across the coping, let it roll back for a rock to fakie. Tap **Shift** while rocked to pivot back in for a rock and roll.
+
+## Ride the bend
+
+Choose **Menu → Change spot → Mill Bend**. Hold **W** from the start and tap **Space** as the front wheels cross the pair of painted stripes. The bar bends left, drops and straightens. Keep the trucks over it for a 50–50. **Mill Bend · Uphill** starts at the other end.
+
+Try this on the straight before the bend, or as the board crosses the middle. Release W and press it again to load the front truck. Release to let both trucks settle. Hold **S** to lift the nose onto a 5–0. You can also turn with **A / D**. A small change of angle can leave a wheel over the bar. Turn farther and the board can slip off.
+
+Turn on **Menu → Session options → Contacts** to see which parts touch. Try the same approach at **Mill Ledge**. On **Bowl rim**, hold W to ride along the concrete. For slides, turn sideways in the air and aim the nose, middle or tail over the edge. Pressure tilts the deck. Landing with the middle of the wood on the edge still gives you a boardslide.
 
 ## Stay on one lip
 
@@ -65,7 +73,9 @@ With less speed along the lip, you can stall. Too little height or a rushed turn
 
 ## What’s still in development
 
-The game still helps with balance and the turn back into the ramp. A straight bar, a round bowl rim and a quarter pipe each have different collision calculations. The next physics goal is to make the same approach behave consistently on all three, including at the seam between two pieces of coping.
+The same contact checks now measure all four wheels, both metal hangers and the underside of the deck against rails, ledges, bowl rims and coping. The board keeps its lateral placement on a rail or rim. On a wide hubba the wheels can carry the load before either hanger reaches the top.
+
+Balance still gets help. A supported board follows gentle curves, and the quarter pipe still guides the turn on re-entry. Hard sideways impacts, tight corners and late flips can produce abrupt corrections. The board rights itself after a bail.
 
 ## Controls
 
@@ -79,5 +89,3 @@ The game still helps with balance and the turn back into the ramp. A straight ba
 | Right mouse | Drag to orbit. Release to keep the angle. Right-click to restore follow. |
 
 **Menu → Session options** lets you slow the game down, hide lip hints, or turn on **Contacts** to see which wheels, hangers and deck sections are bearing weight. You can also set a retry point, change spots or head back to the crossroads.
-
-The 11 m wide mini and the concrete halfpipe check wheel, truck and deck contact. Once you catch, the game helps keep the contact on the coping and guides the drop back in. The board rights itself after a bail. Street rails, ledges and the bowl rim use a simpler angle and edge test. Sharp corners, late flips and hard sideways landings can still produce abrupt corrections.
