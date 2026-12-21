@@ -2,41 +2,46 @@
 
 You are the skateboard. The red scarf marks your nose.
 
-**[Download Skatecraft v0.8.0](https://github.com/mefforts/skatecraft/archive/refs/tags/v0.8.0.zip)**
+**[Download Skatecraft v0.9.0](https://github.com/mefforts/skatecraft/archive/refs/tags/v0.9.0.zip)**
 
 Extract the ZIP and open **Skatecraft.html** in a desktop WebGL 2 browser such as Chrome or Edge. It runs offline.
 
-## Your first run
+## Start with a rock
 
-You start on **The Mini**. Hold **W** and let the board run up both walls. At cruising speed it should reach the coping and roll back down with the same end pointing forward on screen.
+The game opens on **The Mini**. Hold **W** through the flat and let the board climb the wall. Add **S** on the curve. Wait for the front wheels to cross the pipe and the middle of the deck to settle.
 
-On the next climb, keep W down and **hold S** as the wheels start up the curve. Let the front wheels clear the pipe. When the middle of the deck settles on the coping, **release S** to roll back fakie. To roll away nose-first, tap **Shift** while rocked instead.
+- **Rock to fakie** — Release S to bring the front wheels back over the pipe and ride out backward.
+- **Rock and roll** — Tap Shift while rocked, then let go of S. The board turns back into the ramp.
 
-## Try a different contact
+## Try a moving line
 
-| Line | What to do on the way up |
-| --- | --- |
-| Axle stall | Hold S with A or D as you climb. Keep both down until the hangers catch, then release. |
-| Nose stall | Let go of W. Hold S and tap W to shift weight to the nose. |
-| Tail stall | On the curve, tap S twice and hold the second press. |
-| Single truck | Combine nose or tail pressure with A or D during the climb. |
-| Slide or grind | Tap A or D briefly before the wall to approach at a slight angle. Try a rock for a boardslide or turn onto both trucks for a 50–50. |
-| Small air | Release W and press it again low on the curve to pump. A fresh press held high on the wall attempts a transfer. |
-| Disaster | Pump for air. Tap Shift early in flight and hold S to catch the center after the half turn. Holding Shift loads an end instead. |
+Choose **Menu → Change spot → Mini · Right carve**. This sets your starting angle and camera. Hold W from the start and wait until the board begins climbing before you add the other keys. Keep S held through the catch.
 
-Release a held catch to drop back in. A fresh W press on the coping also drops in. Try **Menu → Session options → Contacts** to see where the board actually landed.
+| Trick | What to do | What to watch |
+| --- | --- | --- |
+| Boardslide | Add S alone on the climb. | The middle of the deck slides across the coping. |
+| 50–50 | On a fresh approach, add S and D together on the climb. Let go of D once both trucks catch. | Both hangers grind along the pipe. |
+| 5–0 | From that 50–50, tap D and release it. | The nose lifts and the rear truck stays loaded. |
+| Smith | From the 50–50 or 5–0, hold D. | The nose swings over the open ramp and dips. |
+| Feeble | Hold A instead. | The front wheels cross the coping and rest on the platform. |
+
+Let go of the turn key to lift the nose. **Release S to drop in.** On **Mini · Left carve**, swap A and D. Try the same moves from the regular start by steering slightly across the ramp before you climb. A straighter approach gives you stalls. Come up short or turn late and you can miss the catch.
+
+Use **Menu → Session options** to turn lip hints off or enable **Contacts**. The small board diagram shows the wheels, trucks and wood touching the ramp.
 
 ## Controls
 
 | Input | Action |
 | --- | --- |
-| W | Hold to push, or tap for quicker kicks. |
-| A / D | Steer on wheels, spin in the air or turn the loaded board on the mini wall. |
+| W | Hold to push, tap for quicker kicks. Tap again low on the curve to pump for air. A fresh press on the coping drops in. |
+| A / D | Steer on wheels, spin in the air or turn a loaded board on the mini wall. |
 | S | Hold to manual or balance. On flat ground, tap twice and hold to brake. |
 | Space | Hold for height, release to pop. Hold again in the air, choose a trick with A/D and release. |
-| Shift | Revert on wheels or in flight. Hold A or D as you press to choose the direction. |
-| Right mouse | Drag to orbit the board. Release to keep the angle. Click without dragging to restore follow. |
+| Shift | Revert on wheels or in flight. Hold A or D as you press to choose the direction. Hold Shift through the turn to load the end facing the lip. |
+| Right mouse | Drag to orbit. Release to keep the angle. Right-click to restore follow. |
 
-Use **Menu** to retry, set a marker, change speed or pick another spot. **Mini · Deck** starts you on the platform for a grind. The crossroads, woods, castle and city are still available.
+For a nose stall, release W on the climb, hold S and tap W. For a tail stall, tap S twice on the curve and hold the second press.
 
-The mini and quarter pipes use individual wheel, hanger and deck contacts with assisted weight transfer. This is a prototype. Sharp corners can still cause abrupt corrections. The bowl rim, rails and street ledges use the earlier grind model.
+**Menu** also lets you retry, set a marker, change speed or pick another spot. **Mini · Deck** starts you on the platform. The crossroads, woods, castle and city are still available.
+
+This prototype uses assisted weight transfer and individual wheel, hanger and deck contacts. Rear-truck pivots into Smiths and feebles are available on the wooden mini. Street ledges, rails and the bowl rim use the older grind model. Sharp corners and some off-axis landings can still cause sudden corrections.
